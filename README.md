@@ -2,7 +2,7 @@
 
 A MERN stack web app where any visitor can browse and search information on women's rights, government schemes, helplines and support organizations. An admin logs in to add, edit and delete that information.
 
-**Live app:** `<paste your live link here>`
+**Live app:** https://women-support-portal-4qyn.vercel.app
 **Test admin login:** `admin@portal.com` / `Admin@123` (created by `npm run seed`; change it before real use)
 
 ## Features
